@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MojKalkulator" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/calculator_header</item>
+        <item name="colorPrimaryDark">@color/calculator_background</item>
+        <item name="colorAccent">@color/calculator_header</item>
+        <item name="android:windowBackground">@color/calculator_background</item>
+        <item name="android:statusBarColor">@color/calculator_header</item>
+    </style>
+    
+    <!-- Stil za brojčane tipke -->
+    <style name="CalculatorButton">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:gravity">center</item>
+    </style>
+    
+    <style name="CalculatorButton.Number">
+        <item name="android:background">@color/button_number_bg</item>
+        <item name="android:textColor">@color/button_number_text</item>
+    </style>
+    
+    <style name="CalculatorButton.Operator">
+        <item name="android:background">@color/button_operator_bg</item>
+        <item name="android:textColor">@color/button_operator_text</item>
+    </style>
+    
+    <style name="CalculatorButton.Action">
+        <item name="android:background">@color/button_action_bg</item>
+        <item name="android:textColor">@color/button_action_text</item>
+    </style>
+    
+    <style name="CalculatorButton.Equals">
+        <item name="android:background">@color/button_equals_bg</item>
+        <item name="android:textColor">@color/button_equals_text</item>
+    </style>
+</resources>

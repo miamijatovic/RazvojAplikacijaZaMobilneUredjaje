@@ -1,0 +1,15 @@
+<resources>
+<string name="app_name">MojKalkulator</string>
+<string name="label_ac">AC</string>
+<string name="label_plus_minus">±</string>
+<string name="label_percent">%</string>
+<string name="label_divide">÷</string>
+<string name="label_multiply">×</string>
+<string name="label_minus">−</string>
+<string name="label_plus">+</string>
+<string name="label_equals">=</string>
+<string name="label_dot">.</string>
+<string name="menu_theme">Tema</string>
+<string name="menu_about">O aplikaciji</string>
+<string name="about_message">Autor: ...\nFSRE 2025.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Boje za kalkulator -->
+    <color name="calculator_background">#1E2A47</color>
+    <color name="calculator_header">#FF9800</color>
+    <color name="calculator_display_bg">#1E2A47</color>
+    <color name="calculator_display_text">#FFFFFF</color>
+    
+    <!-- Boje tipki -->
+    <color name="button_number_bg">#2D3F5F</color>
+    <color name="button_number_text">#FFFFFF</color>
+    <color name="button_operator_bg">#3D4F6F</color>
+    <color name="button_operator_text">#FF9800</color>
+    <color name="button_action_bg">#3D4F6F</color>
+    <color name="button_action_text">#FFFFFF</color>
+    <color name="button_equals_bg">#FF9800</color>
+    <color name="button_equals_text">#FFFFFF</color>
+    
+    <!-- Standardne boje -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
